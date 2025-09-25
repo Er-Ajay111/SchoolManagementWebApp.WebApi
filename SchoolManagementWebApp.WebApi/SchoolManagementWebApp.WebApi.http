@@ -1,0 +1,6 @@
+@SchoolManagementWebApp.WebApi_HostAddress = http://localhost:5267
+
+GET {{SchoolManagementWebApp.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
